@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ChanakyaVallala/75dayslcchallenge/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ChanakyaVallala/75dayslcchallenge/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1576-replace-all-s-to-avoid-consecutive-repeating-characters](https://github.com/ChanakyaVallala/75dayslcchallenge/tree/master/1576-replace-all-s-to-avoid-consecutive-repeating-characters) |
+| [1844-replace-all-digits-with-characters](https://github.com/ChanakyaVallala/75dayslcchallenge/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/ChanakyaVallala/75dayslcchallenge/tree/master/1927-sum-game) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ChanakyaVallala/75dayslcchallenge/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/ChanakyaVallala/75dayslcchallenge/tree/master/2452-words-within-two-edits-of-dictionary) |
